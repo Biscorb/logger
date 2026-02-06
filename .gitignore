@@ -1,0 +1,22 @@
+# Azure Functions
+bin
+obj
+appsettings.json
+local.settings.json
+
+# Node
+node_modules
+dist
+*.log
+
+# Azure Functions Core Tools
+.vscode
+.azurefunctions
+
+# Logs
+logs/*.log
+*.log
+
+# OS
+.DS_Store
+Thumbs.db
